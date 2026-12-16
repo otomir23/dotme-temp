@@ -10,12 +10,16 @@ import Socials from "@/components/blocks/Socials.astro"
 <div class="border-2 border-border dark:border-border-dark rounded-2xl p-4 relative flex max-xs:flex-col gap-2 bg-surface dark:bg-surface-dark z-0 not-dark:shadow-md shadow-black/5">
     <Background class="absolute -z-10 inset-0 w-full h-full text-foreground/5 dark:text-foreground-dark/10 rounded-2xl" />
     <PaperclipIllustration class="absolute left-4 -top-5.5 z-20 dark:brightness-35" width={29} />
-    <img
-        src={avatarImage.src}
-        class="border-2 border-border dark:border-border-dark rounded-2xl relative size-38 not-dark:shadow-md shadow-black/5 -left-5 -top-4.5 -rotate-6 z-10"
-        alt="An illustration of a human pale-skinned character with black cat ears and long wavy black hair, smiling. They're wearing a black spiky choker, an oversized olive green jacket, a cyan shirt and a brown messenger bag.
-        Around them are small white doodles of flowers, hearts, and stars. The background is a green dithered photo of the grass field from Porter Robinson's Nurture album cover."
-    />
+    <a href="https://t.me/runkusa_dura" target="_blank" class="border-2 border-border dark:border-border-dark rounded-2xl relative size-38 shrink-0 aspect-square not-dark:shadow-md shadow-black/5 -left-5 -top-4.5 -rotate-6 z-10 overflow-hidden group">
+        <img
+            src={avatarImage.src}
+            alt="An illustration of a human pale-skinned character with black cat ears and long wavy black hair, smiling. They're wearing a black spiky choker, an oversized olive green jacket, a cyan shirt and a brown messenger bag.
+            Around them are small white doodles of flowers, hearts, and stars. The background is a green dithered photo of the grass field from Porter Robinson's Nurture album cover."
+        />
+        <div class="absolute inset-x-0 w-full bottom-0 h-16 bg-linear-to-b from-transparent to-black/75 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition ease-in-out text-center text-xs flex items-end justify-center font-medium text-white/70 pb-2">
+            oc art: @runkusa_dura
+        </div>
+    </a>
     <Socials />
     <div class="flex flex-col gap-1.5 overflow-hidden">
         <BioElement name="name" icon="ball-pen-fill" isTitle>
